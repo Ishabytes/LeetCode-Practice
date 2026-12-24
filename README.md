@@ -152,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Ishabytes/LeetCode-Practice/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Ishabytes/LeetCode-Practice/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2409-count-days-spent-together](https://github.com/Ishabytes/LeetCode-Practice/tree/master/2409-count-days-spent-together) |
+| [3099-harshad-number](https://github.com/Ishabytes/LeetCode-Practice/tree/master/3099-harshad-number) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Ishabytes/LeetCode-Practice/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Ishabytes/LeetCode-Practice/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3886-sum-of-sortable-integers](https://github.com/Ishabytes/LeetCode-Practice/tree/master/3886-sum-of-sortable-integers) |
